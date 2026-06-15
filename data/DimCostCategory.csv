@@ -1,0 +1,8 @@
+CostCategoryKey,CostCategory,CostBehavior,CostGroup,PrimaryDriver,ResponsibleArea
+C010,Materials,Variable,Bill of Materials,Units shipped,Operations
+C020,Direct Labor,Variable,Production labor,Production hours,Operations
+C030,Logistics,Variable,Freight and distribution,Shipments,Supply Chain
+C040,Warranty,Variable,Returns and service claims,Installed base,Service
+C050,Manufacturing Overhead,Fixed,Factory overhead,Absorption rate,Operations
+C060,Regulatory & QA,Fixed,Quality and compliance,Market complexity,Quality
+C070,Inventory Adjustment,Semi-variable,Scrap and write-offs,Inventory aging,Finance

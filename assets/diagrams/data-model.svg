@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="650" viewBox="0 0 860 650">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<rect x="24" y="24" width="812" height="602" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="48" y="62" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#172033" text-anchor="start">Power BI Semantic Model</text>
+<text x="48" y="88" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Star schema for cost analytics and planning</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#94A3B8"/></marker></defs>
+<line x1="322" y1="124" x2="430" y2="188" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="124" x2="430" y2="364" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="124" x2="430" y2="540" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="248" x2="430" y2="188" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="248" x2="430" y2="364" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="248" x2="430" y2="540" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="372" x2="430" y2="188" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="372" x2="430" y2="364" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="322" y1="496" x2="430" y2="364" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="72" y="78" width="250" height="92" rx="8" fill="#EEF6FF" stroke="#60A5FA"/>
+<text x="88" y="106" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">DimDate</text>
+<text x="88" y="130" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Date</text>
+<text x="88" y="147" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">YearMonth</text>
+<text x="88" y="164" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Quarter</text>
+<rect x="72" y="202" width="250" height="92" rx="8" fill="#EEF6FF" stroke="#60A5FA"/>
+<text x="88" y="230" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">DimMarket</text>
+<text x="88" y="254" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">MarketKey</text>
+<text x="88" y="271" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Region</text>
+<text x="88" y="288" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Currency</text>
+<rect x="72" y="326" width="250" height="92" rx="8" fill="#EEF6FF" stroke="#60A5FA"/>
+<text x="88" y="354" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">DimProduct</text>
+<text x="88" y="378" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">ProductKey</text>
+<text x="88" y="395" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">BusinessLine</text>
+<rect x="72" y="450" width="250" height="92" rx="8" fill="#EEF6FF" stroke="#60A5FA"/>
+<text x="88" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">DimCostCategory</text>
+<text x="88" y="502" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">CostCategoryKey</text>
+<text x="88" y="519" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">CostBehavior</text>
+<rect x="430" y="142" width="250" height="92" rx="8" fill="#ECFDF5" stroke="#34D399"/>
+<text x="446" y="170" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">FactSales</text>
+<text x="446" y="194" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">MonthStartDate</text>
+<text x="446" y="211" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">UnitsSold</text>
+<text x="446" y="228" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">RevenueEUR</text>
+<rect x="430" y="318" width="250" height="92" rx="8" fill="#ECFDF5" stroke="#34D399"/>
+<text x="446" y="346" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">FactCOGS</text>
+<text x="446" y="370" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">MonthStartDate</text>
+<text x="446" y="387" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">CostCategoryKey</text>
+<text x="446" y="404" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">CostAmountEUR</text>
+<rect x="430" y="494" width="250" height="92" rx="8" fill="#ECFDF5" stroke="#34D399"/>
+<text x="446" y="522" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033" text-anchor="start">FactCostDrivers</text>
+<text x="446" y="546" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">MonthStartDate</text>
+<text x="446" y="563" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">DriverType</text>
+<text x="446" y="580" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">EstimatedImpactEUR</text>
+</svg>

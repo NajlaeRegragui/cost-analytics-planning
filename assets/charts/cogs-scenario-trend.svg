@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<rect x="24" y="24" width="932" height="492" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="48" y="62" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#172033" text-anchor="start">COGS Scenario Trend</text>
+<text x="48" y="88" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Monthly EUR COGS by scenario</text>
+<line x1="82" y1="450" x2="902" y2="450" stroke="#CBD5E1"/>
+<line x1="82" y1="120" x2="82" y2="450" stroke="#CBD5E1"/>
+<line x1="82" y1="120" x2="902" y2="120" stroke="#EEF2F7"/>
+<text x="70" y="124" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EUR 2.8M</text>
+<line x1="82" y1="202" x2="902" y2="202" stroke="#EEF2F7"/>
+<text x="70" y="206" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EUR 2.7M</text>
+<line x1="82" y1="285" x2="902" y2="285" stroke="#EEF2F7"/>
+<text x="70" y="289" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EUR 2.5M</text>
+<line x1="82" y1="367" x2="902" y2="367" stroke="#EEF2F7"/>
+<text x="70" y="371" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EUR 2.4M</text>
+<line x1="82" y1="450" x2="902" y2="450" stroke="#EEF2F7"/>
+<text x="70" y="454" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EUR 2.3M</text>
+<polyline points="82,422 133,388 184,268 235,264 287,336 338,331 389,410 440,377 492,432 543,405 594,420 645,374 697,359 748,271 799,120 850,144 902,172" fill="none" stroke="#DC2626" stroke-width="3"/>
+<circle cx="82" cy="422" r="4" fill="#DC2626"/>
+<circle cx="287" cy="336" r="4" fill="#DC2626"/>
+<circle cx="492" cy="432" r="4" fill="#DC2626"/>
+<circle cx="697" cy="359" r="4" fill="#DC2626"/>
+<circle cx="902" cy="172" r="4" fill="#DC2626"/>
+<polyline points="82,370 133,376 184,323 235,316 287,308 338,354 389,409 440,406 492,445 543,450 594,430 645,384 697,347 748,260 799,222 850,226 902,226" fill="none" stroke="#2563EB" stroke-width="3"/>
+<circle cx="82" cy="370" r="4" fill="#2563EB"/>
+<circle cx="287" cy="308" r="4" fill="#2563EB"/>
+<circle cx="492" cy="445" r="4" fill="#2563EB"/>
+<circle cx="697" cy="347" r="4" fill="#2563EB"/>
+<circle cx="902" cy="226" r="4" fill="#2563EB"/>
+<polyline points="82,353 133,334 184,308 235,286 287,290 338,335 389,329 440,384 492,407 543,427 594,402 645,357 697,309 748,253 799,215 850,156 902,182" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="82" cy="353" r="4" fill="#059669"/>
+<circle cx="287" cy="290" r="4" fill="#059669"/>
+<circle cx="492" cy="407" r="4" fill="#059669"/>
+<circle cx="697" cy="309" r="4" fill="#059669"/>
+<circle cx="902" cy="182" r="4" fill="#059669"/>
+<text x="82" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2025-01</text>
+<text x="235" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2025-04</text>
+<text x="389" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2025-07</text>
+<text x="543" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2025-10</text>
+<text x="697" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2026-01</text>
+<text x="850" y="478" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">2026-04</text>
+<circle cx="660" cy="78" r="5" fill="#DC2626"/>
+<text x="672" y="82" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="start">Actual</text>
+<circle cx="760" cy="78" r="5" fill="#2563EB"/>
+<text x="772" y="82" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="start">Plan</text>
+<circle cx="860" cy="78" r="5" fill="#059669"/>
+<text x="872" y="82" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="start">Forecast</text>
+</svg>

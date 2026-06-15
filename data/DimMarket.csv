@@ -1,0 +1,7 @@
+MarketKey,Market,Region,MarketType,Currency,EURToLocalRate,LocalFinanceLead,PlanningOwner
+DE,Germany,DACH,Mature,EUR,1.0,Anna Keller,Cost Analytics & Planning
+NL,Netherlands,Western Europe,Mature,EUR,1.0,Sven de Vries,Cost Analytics & Planning
+PL,Poland,Emerging Europe,Emerging,PLN,4.35,Marta Nowak,Cost Analytics & Planning
+TR,Turkey,Emerging EMEA,Emerging,TRY,35.8,Emre Yilmaz,Cost Analytics & Planning
+SA,Saudi Arabia,Emerging MEA,Emerging,SAR,4.05,Noura Al Saud,Cost Analytics & Planning
+ZA,South Africa,Emerging Africa,Emerging,ZAR,19.6,Thabo Mokoena,Cost Analytics & Planning

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#F8FAFC"/>
+<text x="48" y="64" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#111827" text-anchor="start">Cost Analytics &amp; Planning</text>
+<text x="48" y="92" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">Power BI dashboard preview generated from repository CSV data</text>
+<rect x="48" y="124" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="70" y="154" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">Revenue</text>
+<text x="70" y="190" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">EUR 51.3M</text>
+<text x="70" y="212" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Actual scenario</text>
+<rect x="416" y="124" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="438" y="154" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">COGS</text>
+<text x="438" y="190" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">EUR 42.2M</text>
+<text x="438" y="212" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Actual scenario</text>
+<rect x="784" y="124" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="806" y="154" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">Gross Margin</text>
+<text x="806" y="190" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">17.7%</text>
+<text x="806" y="212" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Revenue less COGS</text>
+<rect x="48" y="256" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="70" y="286" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">Units</text>
+<text x="70" y="322" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">21,970</text>
+<text x="70" y="344" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Devices and services</text>
+<rect x="416" y="256" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="438" y="286" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">COGS vs Plan</text>
+<text x="438" y="322" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">+0.6M</text>
+<text x="438" y="344" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Through May 2026</text>
+<rect x="784" y="256" width="330" height="104" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="806" y="286" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B" text-anchor="start">Driver Impact</text>
+<text x="806" y="322" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#172033" text-anchor="start">EUR 0.1M</text>
+<text x="806" y="344" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Management comments</text>
+<rect x="48" y="414" width="512" height="238" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="72" y="450" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#172033" text-anchor="start">Cost Driver Themes</text>
+<circle cx="82" cy="485" r="5" fill="#2563EB"/>
+<text x="100" y="490" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#334155" text-anchor="start">Freight lane surcharge</text>
+<text x="520" y="490" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#172033" text-anchor="end">EUR 0.1M</text>
+<circle cx="82" cy="529" r="5" fill="#2563EB"/>
+<text x="100" y="534" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#334155" text-anchor="start">Supplier price increase</text>
+<text x="520" y="534" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#172033" text-anchor="end">EUR 0.0M</text>
+<rect x="600" y="414" width="552" height="238" rx="8" fill="#FFFFFF" stroke="#D8DEE8"/>
+<text x="624" y="450" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#172033" text-anchor="start">Executive Readout</text>
+<text x="624" y="490" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">- Actual COGS runs above plan in selected emerging markets.</text>
+<text x="624" y="528" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">- Materials and direct labor represent the largest cost pools.</text>
+<text x="624" y="566" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">- Supplier price increases and freight surcharges explain major drivers.</text>
+<text x="624" y="604" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">- Scenario comparison supports monthly planning and variance reviews.</text>
+</svg>

@@ -1,0 +1,5 @@
+ProductKey,Product,ProductFamily,BusinessLine,ListPriceEUR,ExpectedGrossMarginPct
+P100,LifeVest WCD,Wearable Defibrillator,Core Therapy,10400,0.42
+P200,Cardiac Monitor,Monitoring Device,Device,3200,0.25
+P300,Patient Service Kit,Consumables,Service Kit,440,0.18
+P400,Remote Care Subscription,Software & Service,Recurring Service,290,0.15

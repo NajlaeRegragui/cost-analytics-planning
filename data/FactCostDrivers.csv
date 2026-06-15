@@ -1,0 +1,59 @@
+MonthStartDate,MarketKey,DriverType,ImpactArea,ManagementComment,EstimatedImpactEUR
+2025-01-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1656
+2025-01-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-02-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1932
+2025-02-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-03-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2024
+2025-03-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-04-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2024
+2025-04-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-05-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1932
+2025-05-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-06-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2024
+2025-06-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-07-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-07-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1472
+2025-08-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-08-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-09-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-09-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1380
+2025-10-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2025-10-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1380
+2025-11-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2025-11-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1472
+2025-12-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1840
+2025-12-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2026-01-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1932
+2026-01-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1564
+2026-02-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2116
+2026-02-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2026-03-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,5490.0
+2026-03-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,1170.0
+2026-03-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,535.5
+2026-03-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,188.5
+2026-03-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,4117.5
+2026-03-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,877.5
+2026-03-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,376.12
+2026-03-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,130.0
+2026-03-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2024
+2026-03-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
+2026-04-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,5337.5
+2026-04-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,1170.0
+2026-04-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,541.88
+2026-04-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,195.0
+2026-04-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,3660.0
+2026-04-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,877.5
+2026-04-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,395.25
+2026-04-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,133.25
+2026-04-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,2208
+2026-04-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1656
+2026-05-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,5337.5
+2026-05-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,1121.25
+2026-05-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,541.88
+2026-05-01,PL,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,182.0
+2026-05-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,3812.5
+2026-05-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,926.25
+2026-05-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,357.0
+2026-05-01,TR,Supplier price increase,Materials,Material inflation above forecast; renegotiate supplier tiers.,130.0
+2026-05-01,SA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1932
+2026-05-01,ZA,Freight lane surcharge,Logistics,Premium freight used to protect patient delivery SLA.,1748
